@@ -3,7 +3,7 @@ const menuItems = [
     id: 'andhra-veg-thali',
     name: 'Andhra Veg Thali',
     description: 'Pappu, seasonal curry, sambar, rasam, rice, pickle and a little something sweet.',
-    price: 299,
+    price: 600,
     category: 'Thali',
     tag: 'House favourite',
     image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85'
